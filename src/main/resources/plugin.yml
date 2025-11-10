@@ -1,0 +1,15 @@
+name: HitManager
+main: com.gmail.bobason01.hitmanager.HitManager
+version: 1.0
+api-version: 1.18
+author: bobason01
+description: Control invulnerability delay per player or entity type.
+commands:
+  hitmanager:
+    description: HitManager configuration command
+    usage: /hitmanager reload
+    permission: hitmanager.admin
+permissions:
+  hitmanager.admin:
+    description: Allows using /hitmanager reload
+    default: op

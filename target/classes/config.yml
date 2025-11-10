@@ -1,0 +1,9 @@
+# Invulnerability delay setting (in ticks)
+# Set to 0 to disable the feature
+
+player-invul-ticks: 40
+entity-invul-ticks: 40
+
+# Individual entity type settings
+# (Use Bukkit's EntityType names — not case-sensitive)
+entity-types: []
